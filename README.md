@@ -3,7 +3,7 @@
 Repo: https://github.com/ucsb-cs156-f25/jpa02-Shibainuinuinu
 
 
-Deployed at: https://jpa02-shibainuinuinu.dokku-15.cs.ucsb.edu/
+Deployed at: https://jpa02-shibainuinuinu.dokku-15.cs.ucsb.edu
 
 
 # About this repo
