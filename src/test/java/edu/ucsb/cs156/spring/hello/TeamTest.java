@@ -42,4 +42,12 @@ public class TeamTest {
         assertEquals(false, team.equals(t3));
     }
 
+    @Test
+    public void hashcode_returns_corect_hashcode() {
+        Team t1 = new Team("apple");
+        Team t2 = new Team("apple");
+        int expectedResult = 93029211;
+        assertEquals(expectedResult, t1.hashCode());
+        assertEquals(t1.hashCode(), t2.hashCode());
+    }
 }
